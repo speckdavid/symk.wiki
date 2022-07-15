@@ -3,15 +3,19 @@ This section describes how to build and run the SymK Planner with some recommend
 ## Dependencies
 Currently we only support Linux and MacOS systems. The following should install all necessary dependencies.
 ```console
-$ sudo apt-get -y install cmake g++ make python3 autoconf automake
+sudo apt-get -y install cmake g++ make python3 autoconf automake
 ```
-Note: Sym-k should compile on MacOS with the GNU C++ compiler and clang with the same instructions described above. 
-
-## Compiling the Top-k Planner
+## Obtaining Symk
+```console
+git clone https://github.com/speckdavid/symk.git
+cd symk/
+```
+## Compiling Symk
 
 ```console
 $ ./build.py 
 ```
+Note: Sym-k should compile on MacOS with the GNU C++ compiler and clang with the same instructions described above. 
 
 ## Search for a single plan
 ```console
