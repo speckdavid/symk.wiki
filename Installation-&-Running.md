@@ -1,0 +1,26 @@
+This section describes how to build and run the SymK Planner with some recommended configurations.
+
+## Dependencies
+Currently we only support Linux and MacOS systems. The following should install all necessary dependencies.
+```console
+$ sudo apt-get -y install cmake g++ make python3 autoconf automake
+```
+ 
+## Compiling the Top-k Planner
+
+```console
+$ ./build.py 
+```
+
+## Search for a single plan
+```console
+$ ./fast-downward.py domain.pddl problem.pddl --search "sym-bd()"
+```
+
+## Search for the best k plans
+
+Replace **k** with the desired number of plans.
+
+```console
+$ ./fast-downward.py domain.pddl problem.pddl --search "symk-bd(plan_selection=top_k(num_plans=**k**))"
+```
