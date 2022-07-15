@@ -10,6 +10,8 @@ SymK includes several options to efficiently search for a useful set of plans, s
 ## **Wiki hotlinks**
 * [How to install and run SymK](Installation)
 
+More too come... :^)
+
 ## License
 SymK is built on top of [Fast Downward](http://www.fast-downward.org/) (20.06) and [Symbolic Fast Downward](https://people.cs.aau.dk/~alto/software.html). You can find all license details [here](https://github.com/speckdavid/symk/blob/master/LICENSE.md).
 
