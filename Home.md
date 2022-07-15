@@ -8,4 +8,4 @@ Symk supports several important and expressive extensions of classical planning 
 Symk includes several options to efficiently search for a useful set of plans, such as loopless/simple plans only, top-quality plans, or unordered plans. In addition, it is possible to specify a user-defined plan selector that filters plans according to the user's preferences.
 
 # **Wiki hotlinks**
-* [How to install and run Symk](Installation)
+* [How to install and run Symk](Installation & Running)
