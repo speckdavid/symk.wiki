@@ -5,6 +5,8 @@ Currently we only support Linux and MacOS systems. The following should install 
 ```console
 sudo apt-get -y install cmake g++ make python3 autoconf automake
 ```
+Note: SymK should compile on MacOS with the GNU C++ compiler and clang with the same instructions described above.
+
 ## Obtaining Symk
 ```console
 git clone https://github.com/speckdavid/symk.git
@@ -15,7 +17,6 @@ cd symk/
 ```console
 ./build.py 
 ```
-Note: Sym-k should compile on MacOS with the GNU C++ compiler and clang with the same instructions described above. 
 
 ## Search for a single optimal plan
 ```console
