@@ -17,7 +17,7 @@ cd symk/
 ```
 Note: Sym-k should compile on MacOS with the GNU C++ compiler and clang with the same instructions described above. 
 
-## Search for a single plan
+## Search for a single optimal plan
 ```console
 ./fast-downward.py domain.pddl problem.pddl --search "sym-bd()"
 ```
