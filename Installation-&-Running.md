@@ -13,13 +13,13 @@ cd symk/
 ## Compiling Symk
 
 ```console
-$ ./build.py 
+./build.py 
 ```
 Note: Sym-k should compile on MacOS with the GNU C++ compiler and clang with the same instructions described above. 
 
 ## Search for a single plan
 ```console
-$ ./fast-downward.py domain.pddl problem.pddl --search "sym-bd()"
+./fast-downward.py domain.pddl problem.pddl --search "sym-bd()"
 ```
 
 ## Search for the best k plans
@@ -27,5 +27,5 @@ $ ./fast-downward.py domain.pddl problem.pddl --search "sym-bd()"
 Replace **k** with the desired number of plans.
 
 ```console
-$ ./fast-downward.py domain.pddl problem.pddl --search "symk-bd(plan_selection=top_k(num_plans=**k**))"
+./fast-downward.py domain.pddl problem.pddl --search "symk-bd(plan_selection=top_k(num_plans=**k**))"
 ```
