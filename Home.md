@@ -9,3 +9,17 @@ Symk includes several options to efficiently search for a useful set of plans, s
 
 # **Wiki hotlinks**
 * [How to install and run Symk](Installation)
+
+If you use SymK in one of your research projects, please cite our [AAAI 2020 paper](https://speckdavid.github.io/assets/pdf/speck-etal-aaai2020.pdf):
+```
+@InProceedings{speck-et-al-aaai2020,
+  author =       "David Speck and Robert Mattm{\"u}ller and Bernhard Nebel",
+  title =        "Symbolic Top-k Planning",
+  editor =       "Vincent Conitzer and Fei Sha",
+  booktitle =    "Proceedings of the Thirty-Fourth {AAAI} Conference on
+                  Artificial Intelligence ({AAAI} 2020)",
+  publisher =    "{AAAI} Press",
+  year =         "2020",
+  pages =        "9967--9974"
+}
+```
