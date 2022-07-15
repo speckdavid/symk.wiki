@@ -1,16 +1,19 @@
 
-## Symbolic Top-k Planner [![Linux build](https://github.com/speckdavid/symk/workflows/Linux%20build/badge.svg)](https://github.com/speckdavid/symk/actions?query=workflow%3A%22Linux+build%22) [![MacOS build](https://github.com/speckdavid/symk/workflows/MacOS%20build/badge.svg)](https://github.com/speckdavid/symk/actions?query=workflow%3A%22MacOS+build%22)
+# The SymK Planner [![Linux build](https://github.com/speckdavid/symk/workflows/Linux%20build/badge.svg)](https://github.com/speckdavid/symk/actions?query=workflow%3A%22Linux+build%22) [![MacOS build](https://github.com/speckdavid/symk/workflows/MacOS%20build/badge.svg)](https://github.com/speckdavid/symk/actions?query=workflow%3A%22MacOS+build%22)
 
-With Symk, it is possible to find a single optimal or a set of k different least-cost plans for a given classical planning task. 
+SymK is a classic planner that can efficiently find a single optimal plan as well as a set of k best plans.
 
-Symk supports several important and expressive extensions of classical planning that are rarely supported by other classical planners, such as conditional effects, axioms with derived predicates, and state-dependent action costs.
+SymK supports several important and expressive extensions of classical planning that are rarely supported by other classical planners, such as conditional effects, axioms with derived predicates, and state-dependent action costs.
 
-Symk includes several options to efficiently search for a useful set of plans, such as loopless/simple plans only, top-quality plans, or unordered plans. In addition, it is possible to specify a user-defined plan selector that filters plans according to the user's preferences.
+SymK includes several options to efficiently search for a useful set of plans, such as loopless/simple plans only, top-quality plans, or unordered plans. In addition, it is possible to specify a user-defined plan selector that filters plans according to the user's preferences.
 
 ## **Wiki hotlinks**
-* [How to install and run Symk](Installation)
+* [How to install and run SymK](Installation)
 
-## Main source:
+## License
+SymK is built on top of [Fast Downward](http://www.fast-downward.org/) (20.06) and [Symbolic Fast Downward](https://people.cs.aau.dk/~alto/software.html). You can find all license details [here](https://github.com/speckdavid/symk/blob/master/LICENSE.md).
+
+## Citation
 If you use SymK in one of your research projects, please cite our [AAAI 2020 paper](https://speckdavid.github.io/assets/pdf/speck-etal-aaai2020.pdf):
 ```
 @InProceedings{speck-et-al-aaai2020,
@@ -24,3 +27,5 @@ If you use SymK in one of your research projects, please cite our [AAAI 2020 pap
   pages =        "9967--9974"
 }
 ```
+
+Note that several components of SymK have been developed and published separately. The corresponding references can be found in the corresponding subsections of this wiki. We appreciate additional citations of these sources when used.
