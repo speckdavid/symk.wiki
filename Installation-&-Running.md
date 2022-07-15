@@ -5,7 +5,8 @@ Currently we only support Linux and MacOS systems. The following should install 
 ```console
 $ sudo apt-get -y install cmake g++ make python3 autoconf automake
 ```
- 
+Note: Sym-k should compile on MacOS with the GNU C++ compiler and clang with the same instructions described above. 
+
 ## Compiling the Top-k Planner
 
 ```console
