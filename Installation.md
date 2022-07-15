@@ -18,12 +18,12 @@ cd symk/
 ./build.py 
 ```
 
-## Search for a single optimal plan
+## Searching for a single optimal plan
 ```console
 ./fast-downward.py domain.pddl problem.pddl --search "sym-bd()"
 ```
 
-## Search for the best k plans
+## Searching for the best k plans
 
 Replace \*\*k\*\* with the desired number of plans.
 
