@@ -24,7 +24,7 @@ Note: Sym-k should compile on MacOS with the GNU C++ compiler and clang with the
 
 ## Search for the best k plans
 
-Replace **k** with the desired number of plans.
+Replace \*\*k\*\* with the desired number of plans.
 
 ```console
 ./fast-downward.py domain.pddl problem.pddl --search "symk-bd(plan_selection=top_k(num_plans=**k**))"
